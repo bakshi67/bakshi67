@@ -61,7 +61,7 @@ text { font-family: 'JetBrains Mono', monospace; }
 }
 @keyframes name-sweep {
   0%, 16% { opacity: 0; }
-  22% { opacity: 0.78; }
+  22% { opacity: 0.72; }
   30%, 100% { opacity: 0; }
 }
 @keyframes branch-draw {
@@ -86,14 +86,14 @@ text { font-family: 'JetBrains Mono', monospace; }
 </style>
   <defs>
     <linearGradient id="card-accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#38BDF8"/>
-      <stop offset="50%" stop-color="#2DD4BF"/>
-      <stop offset="100%" stop-color="#5EEAD4"/>
+      <stop offset="0%" stop-color="#7C83FD"/>
+      <stop offset="52%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#C084FC"/>
     </linearGradient>
   </defs>
-  <rect x="1" y="1" width="294" height="72" rx="14" fill="#0B1218" stroke="#1C2B36" stroke-width="1.5"/>
-  <rect class="sq" x="16" y="16" width="42" height="42" rx="9" fill="#101B24" stroke="#1C2B36" stroke-width="1" style="animation-delay:0.10s"/>
-  <g class="fade" style="animation-delay:0.10s"><g transform="translate(25,25) scale(1.0000)"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20z" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M2 12h20" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g></g>
-  <text class="fade" x="72" y="42" font-size="15" font-weight="700" fill="#E6F4F1" style="animation-delay:0.10s">Portfolio</text>
-  <text class="fade" x="276" y="42" text-anchor="end" font-size="15" fill="#829EAB" style="animation-delay:0.10s">↗</text>
+  <rect x="1" y="1" width="294" height="72" rx="14" fill="#151B2B" stroke="#30394B" stroke-width="1.5"/>
+  <rect class="sq" x="16" y="16" width="42" height="42" rx="9" fill="#1C2333" stroke="#7C83FD" stroke-opacity="0.55" stroke-width="1.2" style="animation-delay:0.10s"/>
+  <g class="fade" style="animation-delay:0.10s"><g transform="translate(25,25) scale(1.0000)"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20z" fill="none" stroke="#7C83FD" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M2 12h20" fill="none" stroke="#7C83FD" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" fill="none" stroke="#7C83FD" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+  <text class="fade" x="72" y="42" font-size="15" font-weight="700" fill="#E6EDF3" style="animation-delay:0.10s">Portfolio</text>
+  <text class="fade" x="276" y="42" text-anchor="end" font-size="15" fill="#7C83FD" style="animation-delay:0.10s">↗</text>
 </svg>

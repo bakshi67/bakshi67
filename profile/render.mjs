@@ -194,34 +194,39 @@ function buildPreviewHtml(config) {
 <html lang="en">
 <head>
   <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>${esc(config.username)} — GitHub Profile README Preview</title>
   <style>
     * { box-sizing: border-box; }
-    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #101216; color: #eee; padding: 24px; }
-    .toolbar { max-width: 1840px; margin: 0 auto 20px; display: flex; gap: 12px; align-items: center; justify-content: space-between; }
-    .btns { display: flex; gap: 8px; }
-    button { background: #22262e; color: #fff; border: 1px solid #353b47; border-radius: 8px; padding: 8px 14px; cursor: pointer; font-weight: 600; }
-    button.active { background: #e1141a; border-color: #e1141a; }
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #0D1117; color: #E6EDF3; padding: 24px; }
+    .toolbar { max-width: 1840px; margin: 0 auto 20px; display: flex; gap: 12px; align-items: center; justify-content: space-between; flex-wrap: wrap; }
+    .btns { display: flex; gap: 8px; flex-wrap: wrap; }
+    button { background: #151B2B; color: #E6EDF3; border: 1px solid #30394B; border-radius: 8px; padding: 8px 14px; cursor: pointer; font-weight: 600; transition: border-color 0.2s ease, background 0.2s ease; }
+    button:hover { border-color: #38BDF8; }
+    button.active { background: #7C83FD; border-color: #7C83FD; color: #0D1117; }
     .grid { max-width: 1840px; margin: 0 auto; display: flex; gap: 24px; justify-content: center; flex-wrap: wrap; }
-    .readme-col { width: 896px; max-width: 100%; padding: 24px; border-radius: 12px; }
-    .readme-col.dark { background: #0d1117; border: 1px solid #30363d; color: #e6edf3; }
-    .readme-col.light { background: #ffffff; border: 1px solid #d0d7de; color: #1f2328; }
-    .col-label { font-size: 12px; font-weight: 700; letter-spacing: 0.08em; margin-bottom: 14px; opacity: 0.7; }
+    .readme-col { width: 896px; max-width: 100%; padding: 24px; border-radius: 12px; transition: width 0.25s ease; }
+    .readme-col.mobile { width: 390px; padding: 14px; }
+    .readme-col.dark { background: #0D1117; border: 1px solid #30394B; color: #E6EDF3; }
+    .readme-col.light { background: #FFFFFF; border: 1px solid #CBD5E1; color: #0F172A; }
+    .col-label { font-size: 12px; font-weight: 700; letter-spacing: 0.08em; margin-bottom: 14px; opacity: 0.75; }
     .row { margin-bottom: 12px; }
     .row.pair { display: flex; justify-content: space-between; gap: 12px; }
-    .row.pair a { width: 49%; display: block; }
+    .row.pair a { width: 49%; display: block; border-radius: 14px; transition: transform 0.18s ease, box-shadow 0.18s ease; }
     .row.links { display: flex; justify-content: space-between; gap: 10px; }
-    .row.links a { width: 23.5%; display: block; }
+    .row.links a { width: 23.5%; display: block; border-radius: 14px; transition: transform 0.18s ease, box-shadow 0.18s ease; }
+    .row a:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(56, 189, 248, 0.14); }
     img { display: block; }
   </style>
 </head>
 <body>
   <div class="toolbar">
-    <div><strong>${esc(config.fullName)} (@${esc(config.username)})</strong> — Animated SVG Profile Preview</div>
+    <div><strong>${esc(config.fullName)} (@${esc(config.username)})</strong> — Midnight Cyberpunk Profile Preview</div>
     <div class="btns">
       <button class="active" onclick="setMode('both', this)">Both</button>
       <button onclick="setMode('dark', this)">Dark Only</button>
       <button onclick="setMode('light', this)">Light Only</button>
+      <button onclick="toggleViewport(this)">Mobile (390px)</button>
     </div>
   </div>
   <div class="grid" id="grid">
@@ -230,10 +235,14 @@ function buildPreviewHtml(config) {
   </div>
   <script>
     function setMode(mode, btn) {
-      document.querySelectorAll('.btns button').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('.btns button').slice(0, 3).forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
       document.querySelector('.readme-col.dark').style.display = (mode === 'light') ? 'none' : 'block';
       document.querySelector('.readme-col.light').style.display = (mode === 'dark') ? 'none' : 'block';
+    }
+    function toggleViewport(btn) {
+      btn.classList.toggle('active');
+      document.querySelectorAll('.readme-col').forEach(el => el.classList.toggle('mobile'));
     }
   </script>
 </body>

@@ -61,7 +61,7 @@ text { font-family: 'JetBrains Mono', monospace; }
 }
 @keyframes name-sweep {
   0%, 16% { opacity: 0; }
-  22% { opacity: 0.78; }
+  22% { opacity: 0.72; }
   30%, 100% { opacity: 0; }
 }
 @keyframes branch-draw {
@@ -86,47 +86,48 @@ text { font-family: 'JetBrains Mono', monospace; }
 </style>
   <defs>
     <linearGradient id="card-accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#38BDF8"/>
-      <stop offset="50%" stop-color="#2DD4BF"/>
-      <stop offset="100%" stop-color="#5EEAD4"/>
+      <stop offset="0%" stop-color="#7C83FD"/>
+      <stop offset="52%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#C084FC"/>
     </linearGradient>
   </defs>
-  <rect x="1" y="1" width="628" height="203" rx="14" fill="#0B1218" stroke="#1C2B36" stroke-width="1.5"/>
-  <rect class="sq" x="28" y="26" width="12" height="12" rx="3" fill="#2DD4BF" style="animation-delay:0.22s"/>
-  <text class="fade" x="50" y="37" font-size="16" font-weight="700" fill="#E6F4F1" style="animation-delay:0.22s">videomind-ai</text>
-  <text class="fade" x="602" y="37" text-anchor="end" font-size="16" fill="#829EAB" style="animation-delay:0.22s">↗</text>
-  <text class="fade" x="28" y="72" font-size="13" fill="#829EAB" style="animation-delay:0.22s">Autonomous multi-agent pipeline turning YouTube videos</text>
-  <text class="fade" x="28" y="94" font-size="13" fill="#829EAB" style="animation-delay:0.30s">into PDF/DOCX reports and timestamp-grounded RAG chat.</text>
-  <rect class="sq" x="28" y="152" width="10" height="10" rx="2.5" fill="#2DD4BF" style="animation-delay:0.4s"/>
-  <text class="fade" x="46" y="161" font-size="12.5" font-weight="700" fill="#E6F4F1" style="animation-delay:0.4s">Python</text>
+  <rect x="1" y="1" width="628" height="203" rx="14" fill="#151B2B" stroke="#30394B" stroke-width="1.5"/>
+  <rect x="28" y="2" width="120" height="2.5" rx="1.25" fill="#38BDF8" opacity="0.78"/>
+  <rect class="sq" x="28" y="26" width="12" height="12" rx="3" fill="#38BDF8" style="animation-delay:0.22s"/>
+  <text class="fade" x="50" y="37" font-size="16" font-weight="700" fill="#E6EDF3" style="animation-delay:0.22s">videomind-ai</text>
+  <text class="fade" x="602" y="37" text-anchor="end" font-size="16" fill="#38BDF8" style="animation-delay:0.22s">↗</text>
+  <text class="fade" x="28" y="72" font-size="13" fill="#A1AAB8" style="animation-delay:0.22s">Autonomous multi-agent pipeline turning YouTube videos</text>
+  <text class="fade" x="28" y="94" font-size="13" fill="#A1AAB8" style="animation-delay:0.30s">into PDF/DOCX reports and timestamp-grounded RAG chat.</text>
+  <rect class="sq" x="28" y="152" width="10" height="10" rx="2.5" fill="#38BDF8" style="animation-delay:0.4s"/>
+  <text class="fade" x="46" y="161" font-size="12.5" font-weight="700" fill="#E6EDF3" style="animation-delay:0.4s">Python</text>
   <g class="fade" style="animation-delay:0.61s">
-        <rect x="506" y="145" width="96" height="22" rx="6" fill="#101B24" stroke="#1C2B36" stroke-width="1"/>
-        <text x="554" y="160" text-anchor="middle" font-size="11" fill="#829EAB">TypeScript</text>
+        <rect x="506" y="145" width="96" height="22" rx="6" fill="#1C2333" stroke="#30394B" stroke-width="1"/>
+        <text x="554" y="160" text-anchor="middle" font-size="11" fill="#A1AAB8">TypeScript</text>
       </g>
   <g class="fade" style="animation-delay:0.53s">
-        <rect x="454" y="145" width="44" height="22" rx="6" fill="#101B24" stroke="#1C2B36" stroke-width="1"/>
-        <text x="476" y="160" text-anchor="middle" font-size="11" fill="#829EAB">RAG</text>
+        <rect x="454" y="145" width="44" height="22" rx="6" fill="#1C2333" stroke="#30394B" stroke-width="1"/>
+        <text x="476" y="160" text-anchor="middle" font-size="11" fill="#A1AAB8">RAG</text>
       </g>
   <g class="fade" style="animation-delay:0.45s">
-        <rect x="342.2" y="145" width="103.8" height="22" rx="6" fill="#101B24" stroke="#1C2B36" stroke-width="1"/>
-        <text x="394.09999999999997" y="160" text-anchor="middle" font-size="11" fill="#829EAB">Multi-Agent</text>
+        <rect x="342.2" y="145" width="103.8" height="22" rx="6" fill="#1C2333" stroke="#30394B" stroke-width="1"/>
+        <text x="394.09999999999997" y="160" text-anchor="middle" font-size="11" fill="#A1AAB8">Multi-Agent</text>
       </g>
-  <rect class="sq" x="28" y="182" width="10" height="6" rx="1.5" fill="#164E63" style="animation-delay:0.250s"/>
-  <rect class="sq" x="42" y="182" width="10" height="6" rx="1.5" fill="#0D9488" style="animation-delay:0.275s"/>
-  <rect class="sq" x="56" y="182" width="10" height="6" rx="1.5" fill="#164E63" style="animation-delay:0.300s"/>
-  <rect class="sq" x="70" y="182" width="10" height="6" rx="1.5" fill="#2DD4BF" style="animation-delay:0.325s"/>
-  <rect class="sq" x="84" y="182" width="10" height="6" rx="1.5" fill="#164E63" style="animation-delay:0.350s"/>
-  <rect class="sq" x="98" y="182" width="10" height="6" rx="1.5" fill="#0D9488" style="animation-delay:0.375s"/>
-  <rect class="sq" x="112" y="182" width="10" height="6" rx="1.5" fill="#164E63" style="animation-delay:0.400s"/>
-  <rect class="sq" x="126" y="182" width="10" height="6" rx="1.5" fill="#2DD4BF" style="animation-delay:0.425s"/>
-  <rect class="sq" x="140" y="182" width="10" height="6" rx="1.5" fill="#164E63" style="animation-delay:0.450s"/>
-  <rect class="sq" x="154" y="182" width="10" height="6" rx="1.5" fill="#0D9488" style="animation-delay:0.475s"/>
-  <rect class="sq" x="168" y="182" width="10" height="6" rx="1.5" fill="#164E63" style="animation-delay:0.500s"/>
-  <rect class="sq" x="182" y="182" width="10" height="6" rx="1.5" fill="#2DD4BF" style="animation-delay:0.525s"/>
-  <rect class="sq" x="196" y="182" width="10" height="6" rx="1.5" fill="#164E63" style="animation-delay:0.550s"/>
-  <rect class="sq" x="210" y="182" width="10" height="6" rx="1.5" fill="#0D9488" style="animation-delay:0.575s"/>
-  <rect class="sq" x="224" y="182" width="10" height="6" rx="1.5" fill="#164E63" style="animation-delay:0.600s"/>
-  <rect class="sq" x="238" y="182" width="10" height="6" rx="1.5" fill="#2DD4BF" style="animation-delay:0.625s"/>
-  <rect class="sq" x="252" y="182" width="10" height="6" rx="1.5" fill="#164E63" style="animation-delay:0.650s"/>
-  <rect class="sq" x="266" y="182" width="10" height="6" rx="1.5" fill="#0D9488" style="animation-delay:0.675s"/>
+  <rect class="sq" x="28" y="182" width="10" height="6" rx="1.5" fill="#1E3A5F" style="animation-delay:0.250s"/>
+  <rect class="sq" x="42" y="182" width="10" height="6" rx="1.5" fill="#2563A6" style="animation-delay:0.275s"/>
+  <rect class="sq" x="56" y="182" width="10" height="6" rx="1.5" fill="#1E3A5F" style="animation-delay:0.300s"/>
+  <rect class="sq" x="70" y="182" width="10" height="6" rx="1.5" fill="#38BDF8" style="animation-delay:0.325s"/>
+  <rect class="sq" x="84" y="182" width="10" height="6" rx="1.5" fill="#1E3A5F" style="animation-delay:0.350s"/>
+  <rect class="sq" x="98" y="182" width="10" height="6" rx="1.5" fill="#2563A6" style="animation-delay:0.375s"/>
+  <rect class="sq" x="112" y="182" width="10" height="6" rx="1.5" fill="#1E3A5F" style="animation-delay:0.400s"/>
+  <rect class="sq" x="126" y="182" width="10" height="6" rx="1.5" fill="#38BDF8" style="animation-delay:0.425s"/>
+  <rect class="sq" x="140" y="182" width="10" height="6" rx="1.5" fill="#1E3A5F" style="animation-delay:0.450s"/>
+  <rect class="sq" x="154" y="182" width="10" height="6" rx="1.5" fill="#2563A6" style="animation-delay:0.475s"/>
+  <rect class="sq" x="168" y="182" width="10" height="6" rx="1.5" fill="#1E3A5F" style="animation-delay:0.500s"/>
+  <rect class="sq" x="182" y="182" width="10" height="6" rx="1.5" fill="#38BDF8" style="animation-delay:0.525s"/>
+  <rect class="sq" x="196" y="182" width="10" height="6" rx="1.5" fill="#1E3A5F" style="animation-delay:0.550s"/>
+  <rect class="sq" x="210" y="182" width="10" height="6" rx="1.5" fill="#2563A6" style="animation-delay:0.575s"/>
+  <rect class="sq" x="224" y="182" width="10" height="6" rx="1.5" fill="#1E3A5F" style="animation-delay:0.600s"/>
+  <rect class="sq" x="238" y="182" width="10" height="6" rx="1.5" fill="#38BDF8" style="animation-delay:0.625s"/>
+  <rect class="sq" x="252" y="182" width="10" height="6" rx="1.5" fill="#1E3A5F" style="animation-delay:0.650s"/>
+  <rect class="sq" x="266" y="182" width="10" height="6" rx="1.5" fill="#2563A6" style="animation-delay:0.675s"/>
 </svg>

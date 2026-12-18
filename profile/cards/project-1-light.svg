@@ -61,7 +61,7 @@ text { font-family: 'JetBrains Mono', monospace; }
 }
 @keyframes name-sweep {
   0%, 16% { opacity: 0; }
-  22% { opacity: 0.78; }
+  22% { opacity: 0.72; }
   30%, 100% { opacity: 0; }
 }
 @keyframes branch-draw {
@@ -86,47 +86,48 @@ text { font-family: 'JetBrains Mono', monospace; }
 </style>
   <defs>
     <linearGradient id="card-accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#0284C7"/>
-      <stop offset="50%" stop-color="#0D9488"/>
-      <stop offset="100%" stop-color="#0F766E"/>
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="52%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#9333EA"/>
     </linearGradient>
   </defs>
-  <rect x="1" y="1" width="628" height="203" rx="14" fill="#F6FAF9" stroke="#D5E5E1" stroke-width="1.5"/>
-  <rect class="sq" x="28" y="26" width="12" height="12" rx="3" fill="#0284C7" style="animation-delay:0.12s"/>
-  <text class="fade" x="50" y="37" font-size="16" font-weight="700" fill="#0F2429" style="animation-delay:0.12s">final-year-project-</text>
-  <text class="fade" x="602" y="37" text-anchor="end" font-size="16" fill="#52727A" style="animation-delay:0.12s">↗</text>
-  <text class="fade" x="28" y="72" font-size="13" fill="#52727A" style="animation-delay:0.22s">Multimodal ECG/PPG/SpO2 deep learning with XAI and MQTT</text>
-  <text class="fade" x="28" y="94" font-size="13" fill="#52727A" style="animation-delay:0.30s">semantic communication for remote patient monitoring.</text>
-  <rect class="sq" x="28" y="152" width="10" height="10" rx="2.5" fill="#0284C7" style="animation-delay:0.4s"/>
-  <text class="fade" x="46" y="161" font-size="12.5" font-weight="700" fill="#0F2429" style="animation-delay:0.4s">Python</text>
+  <rect x="1" y="1" width="628" height="203" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="28" y="2" width="120" height="2.5" rx="1.25" fill="#4F46E5" opacity="0.78"/>
+  <rect class="sq" x="28" y="26" width="12" height="12" rx="3" fill="#4F46E5" style="animation-delay:0.12s"/>
+  <text class="fade" x="50" y="37" font-size="16" font-weight="700" fill="#0F172A" style="animation-delay:0.12s">final-year-project-</text>
+  <text class="fade" x="602" y="37" text-anchor="end" font-size="16" fill="#4F46E5" style="animation-delay:0.12s">↗</text>
+  <text class="fade" x="28" y="72" font-size="13" fill="#334155" style="animation-delay:0.22s">Multimodal ECG/PPG/SpO2 deep learning with XAI and MQTT</text>
+  <text class="fade" x="28" y="94" font-size="13" fill="#334155" style="animation-delay:0.30s">semantic communication for remote patient monitoring.</text>
+  <rect class="sq" x="28" y="152" width="10" height="10" rx="2.5" fill="#4F46E5" style="animation-delay:0.4s"/>
+  <text class="fade" x="46" y="161" font-size="12.5" font-weight="700" fill="#0F172A" style="animation-delay:0.4s">Python</text>
   <g class="fade" style="animation-delay:0.61s">
-        <rect x="552.8" y="145" width="49.2" height="22" rx="6" fill="#ECF4F2" stroke="#D5E5E1" stroke-width="1"/>
-        <text x="577.4" y="160" text-anchor="middle" font-size="11" fill="#52727A">MQTT</text>
+        <rect x="552.8" y="145" width="49.2" height="22" rx="6" fill="#EFF4FB" stroke="#CBD5E1" stroke-width="1"/>
+        <text x="577.4" y="160" text-anchor="middle" font-size="11" fill="#334155">MQTT</text>
       </g>
   <g class="fade" style="animation-delay:0.53s">
-        <rect x="500.79999999999995" y="145" width="44" height="22" rx="6" fill="#ECF4F2" stroke="#D5E5E1" stroke-width="1"/>
-        <text x="522.8" y="160" text-anchor="middle" font-size="11" fill="#52727A">XAI</text>
+        <rect x="500.79999999999995" y="145" width="44" height="22" rx="6" fill="#EFF4FB" stroke="#CBD5E1" stroke-width="1"/>
+        <text x="522.8" y="160" text-anchor="middle" font-size="11" fill="#334155">XAI</text>
       </g>
   <g class="fade" style="animation-delay:0.45s">
-        <rect x="420.19999999999993" y="145" width="72.6" height="22" rx="6" fill="#ECF4F2" stroke="#D5E5E1" stroke-width="1"/>
-        <text x="456.49999999999994" y="160" text-anchor="middle" font-size="11" fill="#52727A">PyTorch</text>
+        <rect x="420.19999999999993" y="145" width="72.6" height="22" rx="6" fill="#EFF4FB" stroke="#CBD5E1" stroke-width="1"/>
+        <text x="456.49999999999994" y="160" text-anchor="middle" font-size="11" fill="#334155">PyTorch</text>
       </g>
-  <rect class="sq" x="28" y="182" width="10" height="6" rx="1.5" fill="#0284C7" style="animation-delay:0.250s"/>
-  <rect class="sq" x="42" y="182" width="10" height="6" rx="1.5" fill="#A7F3D0" style="animation-delay:0.275s"/>
-  <rect class="sq" x="56" y="182" width="10" height="6" rx="1.5" fill="#5EEAD4" style="animation-delay:0.300s"/>
-  <rect class="sq" x="70" y="182" width="10" height="6" rx="1.5" fill="#A7F3D0" style="animation-delay:0.325s"/>
-  <rect class="sq" x="84" y="182" width="10" height="6" rx="1.5" fill="#0284C7" style="animation-delay:0.350s"/>
-  <rect class="sq" x="98" y="182" width="10" height="6" rx="1.5" fill="#A7F3D0" style="animation-delay:0.375s"/>
-  <rect class="sq" x="112" y="182" width="10" height="6" rx="1.5" fill="#5EEAD4" style="animation-delay:0.400s"/>
-  <rect class="sq" x="126" y="182" width="10" height="6" rx="1.5" fill="#A7F3D0" style="animation-delay:0.425s"/>
-  <rect class="sq" x="140" y="182" width="10" height="6" rx="1.5" fill="#0284C7" style="animation-delay:0.450s"/>
-  <rect class="sq" x="154" y="182" width="10" height="6" rx="1.5" fill="#A7F3D0" style="animation-delay:0.475s"/>
-  <rect class="sq" x="168" y="182" width="10" height="6" rx="1.5" fill="#5EEAD4" style="animation-delay:0.500s"/>
-  <rect class="sq" x="182" y="182" width="10" height="6" rx="1.5" fill="#A7F3D0" style="animation-delay:0.525s"/>
-  <rect class="sq" x="196" y="182" width="10" height="6" rx="1.5" fill="#0284C7" style="animation-delay:0.550s"/>
-  <rect class="sq" x="210" y="182" width="10" height="6" rx="1.5" fill="#A7F3D0" style="animation-delay:0.575s"/>
-  <rect class="sq" x="224" y="182" width="10" height="6" rx="1.5" fill="#5EEAD4" style="animation-delay:0.600s"/>
-  <rect class="sq" x="238" y="182" width="10" height="6" rx="1.5" fill="#A7F3D0" style="animation-delay:0.625s"/>
-  <rect class="sq" x="252" y="182" width="10" height="6" rx="1.5" fill="#0284C7" style="animation-delay:0.650s"/>
-  <rect class="sq" x="266" y="182" width="10" height="6" rx="1.5" fill="#A7F3D0" style="animation-delay:0.675s"/>
+  <rect class="sq" x="28" y="182" width="10" height="6" rx="1.5" fill="#4F46E5" style="animation-delay:0.250s"/>
+  <rect class="sq" x="42" y="182" width="10" height="6" rx="1.5" fill="#BFDBFE" style="animation-delay:0.275s"/>
+  <rect class="sq" x="56" y="182" width="10" height="6" rx="1.5" fill="#60A5FA" style="animation-delay:0.300s"/>
+  <rect class="sq" x="70" y="182" width="10" height="6" rx="1.5" fill="#BFDBFE" style="animation-delay:0.325s"/>
+  <rect class="sq" x="84" y="182" width="10" height="6" rx="1.5" fill="#4F46E5" style="animation-delay:0.350s"/>
+  <rect class="sq" x="98" y="182" width="10" height="6" rx="1.5" fill="#BFDBFE" style="animation-delay:0.375s"/>
+  <rect class="sq" x="112" y="182" width="10" height="6" rx="1.5" fill="#60A5FA" style="animation-delay:0.400s"/>
+  <rect class="sq" x="126" y="182" width="10" height="6" rx="1.5" fill="#BFDBFE" style="animation-delay:0.425s"/>
+  <rect class="sq" x="140" y="182" width="10" height="6" rx="1.5" fill="#4F46E5" style="animation-delay:0.450s"/>
+  <rect class="sq" x="154" y="182" width="10" height="6" rx="1.5" fill="#BFDBFE" style="animation-delay:0.475s"/>
+  <rect class="sq" x="168" y="182" width="10" height="6" rx="1.5" fill="#60A5FA" style="animation-delay:0.500s"/>
+  <rect class="sq" x="182" y="182" width="10" height="6" rx="1.5" fill="#BFDBFE" style="animation-delay:0.525s"/>
+  <rect class="sq" x="196" y="182" width="10" height="6" rx="1.5" fill="#4F46E5" style="animation-delay:0.550s"/>
+  <rect class="sq" x="210" y="182" width="10" height="6" rx="1.5" fill="#BFDBFE" style="animation-delay:0.575s"/>
+  <rect class="sq" x="224" y="182" width="10" height="6" rx="1.5" fill="#60A5FA" style="animation-delay:0.600s"/>
+  <rect class="sq" x="238" y="182" width="10" height="6" rx="1.5" fill="#BFDBFE" style="animation-delay:0.625s"/>
+  <rect class="sq" x="252" y="182" width="10" height="6" rx="1.5" fill="#4F46E5" style="animation-delay:0.650s"/>
+  <rect class="sq" x="266" y="182" width="10" height="6" rx="1.5" fill="#BFDBFE" style="animation-delay:0.675s"/>
 </svg>

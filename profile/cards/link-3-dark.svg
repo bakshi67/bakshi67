@@ -61,7 +61,7 @@ text { font-family: 'JetBrains Mono', monospace; }
 }
 @keyframes name-sweep {
   0%, 16% { opacity: 0; }
-  22% { opacity: 0.78; }
+  22% { opacity: 0.72; }
   30%, 100% { opacity: 0; }
 }
 @keyframes branch-draw {
@@ -86,14 +86,14 @@ text { font-family: 'JetBrains Mono', monospace; }
 </style>
   <defs>
     <linearGradient id="card-accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#38BDF8"/>
-      <stop offset="50%" stop-color="#2DD4BF"/>
-      <stop offset="100%" stop-color="#5EEAD4"/>
+      <stop offset="0%" stop-color="#7C83FD"/>
+      <stop offset="52%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#C084FC"/>
     </linearGradient>
   </defs>
-  <rect x="1" y="1" width="294" height="72" rx="14" fill="#0B1218" stroke="#1C2B36" stroke-width="1.5"/>
-  <rect class="sq" x="16" y="16" width="42" height="42" rx="9" fill="#101B24" stroke="#1C2B36" stroke-width="1" style="animation-delay:0.30s"/>
-  <g class="fade" style="animation-delay:0.30s"><g transform="translate(25,25) scale(1.0000)"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" fill="#A78BFA"/></g></g>
-  <text class="fade" x="72" y="42" font-size="15" font-weight="700" fill="#E6F4F1" style="animation-delay:0.30s">LinkedIn</text>
-  <text class="fade" x="276" y="42" text-anchor="end" font-size="15" fill="#829EAB" style="animation-delay:0.30s">↗</text>
+  <rect x="1" y="1" width="294" height="72" rx="14" fill="#151B2B" stroke="#30394B" stroke-width="1.5"/>
+  <rect class="sq" x="16" y="16" width="42" height="42" rx="9" fill="#1C2333" stroke="#36CFC9" stroke-opacity="0.55" stroke-width="1.2" style="animation-delay:0.30s"/>
+  <g class="fade" style="animation-delay:0.30s"><g transform="translate(25,25) scale(1.0000)"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" fill="#3a84cd"/></g></g>
+  <text class="fade" x="72" y="42" font-size="15" font-weight="700" fill="#E6EDF3" style="animation-delay:0.30s">LinkedIn</text>
+  <text class="fade" x="276" y="42" text-anchor="end" font-size="15" fill="#36CFC9" style="animation-delay:0.30s">↗</text>
 </svg>
