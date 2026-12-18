@@ -68,7 +68,7 @@ text { font-family: 'JetBrains Mono', monospace; }
 }
 @keyframes name-sweep {
   0%, 16% { opacity: 0; }
-  22% { opacity: 0.9; }
+  22% { opacity: 0.78; }
   30%, 100% { opacity: 0; }
 }
 @keyframes branch-draw {
@@ -98,6 +98,13 @@ async function wrapCard(width, height, theme, textSamples, body, { bold = true }
   return `<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img">
   <style>${baseCss(fontCss)}</style>
+  <defs>
+    <linearGradient id="card-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="${theme.aurora[0]}"/>
+      <stop offset="50%" stop-color="${theme.aurora[2]}"/>
+      <stop offset="100%" stop-color="${theme.aurora[4]}"/>
+    </linearGradient>
+  </defs>
   <rect x="1" y="1" width="${width - 2}" height="${height - 2}" rx="14" fill="${theme.bg}" stroke="${theme.border}" stroke-width="1.5"/>
   ${body}
 </svg>
@@ -106,7 +113,7 @@ async function wrapCard(width, height, theme, textSamples, body, { bold = true }
 
 function renderCardTitle(width, theme, label, command, { isSample = false, rightBadge = '' } = {}) {
   const parts = [
-    `<rect x="32" y="28" width="12" height="12" rx="2.5" fill="${theme.accent}"/>`,
+    `<rect x="32" y="28" width="12" height="12" rx="3" fill="url(#card-accent)"/>`,
     `<text x="54" y="39" font-size="14" font-weight="700" fill="${theme.text}">${esc(label)}</text>`,
   ];
   const cmdX = 54 + label.length * 9.5 + 16;
@@ -125,7 +132,7 @@ function renderCardTitle(width, theme, label, command, { isSample = false, right
     const pillX = width - 32 - pillW;
     parts.push(
       `<rect x="${pillX}" y="23" width="${pillW}" height="22" rx="6" fill="${theme.tileBg}" stroke="${theme.border}" stroke-width="1"/>`,
-      `<text x="${pillX + pillW / 2}" y="38" text-anchor="middle" font-size="11.5" font-weight="700" fill="${theme.text}">${esc(rightBadge)}</text>`
+      `<text x="${pillX + pillW / 2}" y="38" text-anchor="middle" font-size="11.5" font-weight="700" fill="${theme.accent}">${esc(rightBadge)}</text>`
     );
   }
   return parts.join('\n  ');
@@ -136,6 +143,9 @@ export async function renderHeaderCard(config, portraitGrid, theme) {
   const H = 420;
   const texts = [config.name, config.role, config.location, `@${config.username}`, '0123456789'];
   const items = [];
+
+  // Subtle framed container behind 40x40 portrait
+  items.push(`<rect x="30" y="30" width="358" height="358" rx="14" fill="${theme.tileBg}" stroke="${theme.border}" stroke-width="1.2"/>`);
 
   // 40x40 portrait on left
   const pSize = portraitGrid.length;
@@ -151,11 +161,11 @@ export async function renderHeaderCard(config, portraitGrid, theme) {
       const x = (pStartX + c * pPitch).toFixed(1);
       const y = (pStartY + r * pPitch).toFixed(1);
       const delay = ((r + c) * 0.014).toFixed(3);
-      items.push(`<rect class="sq" x="${x}" y="${y}" width="${pBox}" height="${pBox}" rx="1.6" fill="${fill}" style="animation-delay:${delay}s"/>`);
+      items.push(`<rect class="sq" x="${x}" y="${y}" width="${pBox}" height="${pBox}" rx="1.7" fill="${fill}" style="animation-delay:${delay}s"/>`);
     }
   }
 
-  // Right side contribution grid + 5x7 pixel-art name
+  // Right side contribution grid + 5x7 pixel-art aurora name
   const gX = 420;
   const gY = 44;
   const cols = 45;
@@ -164,13 +174,14 @@ export async function renderHeaderCard(config, portraitGrid, theme) {
   const box = 14.5;
   const rand = seededRand(6701);
   const nameSet = getNamePixelSet(config.name, cols, rows);
+  const nameLen = Math.max(1, String(config.name ?? 'ARGHA').length);
 
   for (let r = 0; r < rows; r += 1) {
     for (let c = 0; c < cols; c += 1) {
       const x = gX + c * pitch;
       const y = gY + r * pitch;
       const bgRoll = rand();
-      const bgLvl = bgRoll < 0.62 ? 0 : bgRoll < 0.88 ? 1 : 2;
+      const bgLvl = bgRoll < 0.65 ? 0 : bgRoll < 0.9 ? 1 : 2;
       const bgDelay = ((c * 0.012) + (r * 0.018)).toFixed(3);
       items.push(`<rect class="sq" x="${x}" y="${y}" width="${box}" height="${box}" rx="3" fill="${theme.squares[bgLvl]}" style="animation-delay:${bgDelay}s"/>`);
 
@@ -178,8 +189,9 @@ export async function renderHeaderCard(config, portraitGrid, theme) {
       if (hit) {
         const nameDelay = (0.55 + c * 0.025).toFixed(3);
         const sweepDelay = (c * 0.022).toFixed(3);
-        const nameColor = theme.mode === 'dark' ? theme.squares[4] : theme.squares[3];
-        const glowColor = theme.mode === 'dark' ? '#FFFFFF' : '#FFDFDD';
+        const auroraIdx = Math.min(theme.aurora.length - 1, Math.floor((hit.letterIdx / nameLen) * theme.aurora.length));
+        const nameColor = theme.aurora[auroraIdx];
+        const glowColor = theme.mode === 'dark' ? '#E6F4F1' : '#CCFBF1';
         items.push(`<rect class="sq" x="${x}" y="${y}" width="${box}" height="${box}" rx="3" fill="${nameColor}" style="animation-delay:${nameDelay}s"/>`);
         items.push(`<rect class="sweep" x="${x}" y="${y}" width="${box}" height="${box}" rx="3" fill="${glowColor}" style="animation-delay:${sweepDelay}s"/>`);
       }
@@ -189,18 +201,18 @@ export async function renderHeaderCard(config, portraitGrid, theme) {
   // Role and location underneath grid
   items.push(
     `<text class="fade" x="420" y="290" font-size="21" font-weight="700" fill="${theme.text}" style="animation-delay:0.75s">${esc(config.role)}</text>`,
-    `<rect class="sq" x="420" y="317" width="12" height="12" rx="2.5" fill="${theme.accent}" style="animation-delay:0.9s"/>`,
+    `<rect class="sq" x="420" y="317" width="12" height="12" rx="3" fill="${theme.aurora[0]}" style="animation-delay:0.9s"/>`,
     `<text class="fade" x="442" y="328" font-size="15" fill="${theme.muted}" style="animation-delay:0.9s">${esc(config.location)}</text>`,
-    `<rect class="sq" x="620" y="317" width="12" height="12" rx="2.5" fill="${theme.squares[2]}" style="animation-delay:1.0s"/>`,
+    `<rect class="sq" x="620" y="317" width="12" height="12" rx="3" fill="${theme.aurora[3]}" style="animation-delay:1.0s"/>`,
     `<text class="fade" x="642" y="328" font-size="15" fill="${theme.muted}" style="animation-delay:1.0s">@${esc(config.username)}</text>`
   );
 
-  // Subtle decorative square strip at bottom right
+  // Soothing aurora strip at bottom right
   for (let i = 0; i < 24; i += 1) {
-    const lvl = i % 5 === 0 ? 3 : i % 3 === 0 ? 2 : 1;
     const x = 420 + i * 18;
+    const fill = i % 4 === 0 ? theme.aurora[i % theme.aurora.length] : theme.squares[i % 2 === 0 ? 1 : 2];
     const delay = (0.95 + i * 0.02).toFixed(3);
-    items.push(`<rect class="sq" x="${x}" y="362" width="12" height="12" rx="2.5" fill="${theme.squares[lvl]}" style="animation-delay:${delay}s"/>`);
+    items.push(`<rect class="sq" x="${x}" y="362" width="12" height="12" rx="3" fill="${fill}" style="animation-delay:${delay}s"/>`);
   }
 
   return wrapCard(W, H, theme, texts, items.join('\n  '));
@@ -226,15 +238,15 @@ export async function renderAboutCard(config, theme) {
     const hash = shortHash(c.message);
     const delay = (0.2 + idx * 0.2).toFixed(2);
     const isHead = idx === 0;
-    const nodeFill = isHead ? theme.accent : theme.squares[2];
+    const nodeFill = isHead ? theme.aurora[0] : theme.aurora[Math.min(theme.aurora.length - 1, idx)];
 
     items.push(`<rect class="sq" x="35" y="${y - 7}" width="14" height="14" rx="3.5" fill="${nodeFill}" stroke="${theme.bg}" stroke-width="2" style="animation-delay:${delay}s"/>`);
 
-    const headTag = isHead ? `<tspan dx="10" fill="${theme.accent}" font-weight="700">(HEAD -&gt; main)</tspan>` : '';
+    const headTag = isHead ? `<tspan dx="10" fill="${theme.accentAlt}" font-weight="700">(HEAD -&gt; main)</tspan>` : '';
     items.push(
       `<g class="fade" style="animation-delay:${delay}s">
         <text x="66" y="${y + 4}" font-size="13.5" fill="${theme.text}">
-          <tspan fill="${theme.squares[3]}" font-weight="700">${esc(hash)}</tspan>${headTag}<tspan dx="10">${esc(c.message)}</tspan>
+          <tspan fill="${theme.accent}" font-weight="700">${esc(hash)}</tspan>${headTag}<tspan dx="10">${esc(c.message)}</tspan>
         </text>
         <text x="${W - 36}" y="${y + 4}" text-anchor="end" font-size="12.5" fill="${theme.muted}">${esc(c.date)}</text>
       </g>`
@@ -265,7 +277,7 @@ export async function renderStackCard(config, theme) {
     const x = startX + c * (tileW + gap);
     const y = startY + r * (tileH + gap);
     const delay = (0.1 + idx * 0.06).toFixed(2);
-    const iconColor = idx % 2 === 0 ? theme.accent : theme.text;
+    const iconColor = theme.stackAccents[idx % theme.stackAccents.length];
     const iconSvg = renderIconSvg(tool, { x: x + (tileW - 36) / 2, y: y + 22, size: 36, color: iconColor });
 
     items.push(
@@ -290,7 +302,7 @@ export async function renderStatsCard(stats, isSample, theme) {
     { label: 'Stars', value: stats.stars },
     { label: 'Repos', value: stats.repos },
   ];
-  const texts = ['stats', 'gh api user', 'Sample data', 'Followers', String(stats.followers), ...metrics.flatMap((m) => [m.label, String(m.value)])];
+  const texts = ['stats', 'gh api user', 'Sample data', 'followers', String(stats.followers), ...metrics.flatMap((m) => [m.label, String(m.value)])];
   const items = [renderCardTitle(W, theme, 'stats', 'gh api user', { isSample, rightBadge: isSample ? '' : `${stats.followers} followers` })];
 
   const colW = 92;
@@ -308,9 +320,13 @@ export async function renderStatsCard(stats, isSample, theme) {
 
     for (let b = 0; b < count; b += 1) {
       const by = baseY - (b + 1) * (blockH + blockGap);
-      const shadeIdx = m.value <= 0 ? 0 : Math.min(4, 1 + Math.floor((b / Math.max(1, count - 1)) * 3.4));
+      const fill = m.value <= 0
+        ? theme.squares[0]
+        : b === count - 1
+          ? theme.aurora[0]
+          : theme.squares[Math.min(4, 1 + Math.floor((b / Math.max(1, count - 1)) * 3.4))];
       const delay = (0.15 + colIdx * 0.1 + b * 0.05).toFixed(2);
-      items.push(`<rect class="drop" x="${bx}" y="${by}" width="${blockW}" height="${blockH}" rx="3" fill="${theme.squares[shadeIdx]}" style="animation-delay:${delay}s"/>`);
+      items.push(`<rect class="drop" x="${bx}" y="${by}" width="${blockW}" height="${blockH}" rx="3.5" fill="${fill}" style="animation-delay:${delay}s"/>`);
     }
 
     const topY = baseY - count * (blockH + blockGap) - 10;
@@ -335,10 +351,10 @@ export async function renderLanguagesCard(languages, isSample, theme) {
     entries.push({ name: 'Other', percent: otherPct });
   }
 
-  // Allocate exactly 100 squares proportionally
-  const rawCounts = entries.map((e) => (e.percent / Math.max(1, entries.reduce((s, x) => s + x.percent, 0))) * 100);
+  const totalPct = Math.max(1, entries.reduce((s, x) => s + x.percent, 0));
+  const rawCounts = entries.map((e) => (e.percent / totalPct) * 100);
   const counts = rawCounts.map((v) => Math.floor(v));
-  let remainder = 100 - counts.reduce((a, b) => a + b, 0);
+  const remainder = 100 - counts.reduce((a, b) => a + b, 0);
   const order = rawCounts
     .map((v, i) => ({ i, frac: v - counts[i] }))
     .sort((a, b) => b.frac - a.frac);
@@ -346,7 +362,7 @@ export async function renderLanguagesCard(languages, isSample, theme) {
     counts[order[k % order.length].i] += 1;
   }
 
-  const swatches = [theme.squares[4], theme.squares[3], theme.squares[2], theme.squares[1], theme.squares[0]];
+  const swatches = theme.langSwatches;
   const cellColors = [];
   entries.forEach((e, i) => {
     const col = swatches[i % swatches.length];
@@ -404,6 +420,11 @@ function levelFromCount(count, levelStr) {
   return 4;
 }
 
+function formatDays(n) {
+  const count = n ?? 0;
+  return `${count} ${count === 1 ? 'day' : 'days'}`;
+}
+
 export async function renderStreakCard(calendar, isSample, theme) {
   const W = 1280;
   const H = 310;
@@ -417,6 +438,9 @@ export async function renderStreakCard(calendar, isSample, theme) {
     ? `${calendar.longestStreak.start} → ${calendar.longestStreak.end}`
     : '—';
 
+  const curText = formatDays(calendar.currentStreak?.count);
+  const longText = formatDays(calendar.longestStreak?.count);
+
   const texts = [
     'streak',
     'contributions (last 12 months)',
@@ -424,10 +448,10 @@ export async function renderStreakCard(calendar, isSample, theme) {
     'Total Contributions',
     String(calendar.totalContributions),
     'Current Streak',
-    `${calendar.currentStreak?.count ?? 0} days`,
+    curText,
     curRange,
     'Longest Streak',
-    `${calendar.longestStreak?.count ?? 0} days`,
+    longText,
     longRange,
   ];
   const items = [renderCardTitle(W, theme, 'streak', 'contributions (last 12 months)', { isSample })];
@@ -437,6 +461,7 @@ export async function renderStreakCard(calendar, isSample, theme) {
   const gy = 86;
   const sq = 13.5;
   const pitch = 16;
+  const streakHighlight = theme.aurora[0];
 
   weeks.forEach((week, wi) => {
     const days = week.contributionDays ?? [];
@@ -450,17 +475,16 @@ export async function renderStreakCard(calendar, isSample, theme) {
       if (longestDates.has(day.date)) {
         const idx = longestDates.get(day.date);
         const sDelay = (0.95 + idx * 0.045).toFixed(3);
-        const streakColor = theme.mode === 'dark' ? '#FF7D80' : '#9A0B10';
-        items.push(`<rect class="sq" x="${x}" y="${y}" width="${sq}" height="${sq}" rx="2.8" fill="${streakColor}" stroke="${theme.text}" stroke-width="1" style="animation-delay:${sDelay}s"/>`);
+        items.push(`<rect class="sq" x="${x}" y="${y}" width="${sq}" height="${sq}" rx="2.8" fill="${streakHighlight}" stroke="${theme.text}" stroke-width="1" style="animation-delay:${sDelay}s"/>`);
       }
     });
   });
 
   // 3 summary cards on right
   const boxes = [
-    { label: 'Total Contributions', value: String(calendar.totalContributions), sub: 'Last 12 months' },
-    { label: 'Current Streak', value: `${calendar.currentStreak?.count ?? 0} days`, sub: curRange },
-    { label: 'Longest Streak', value: `${calendar.longestStreak?.count ?? 0} days`, sub: longRange },
+    { label: 'Total Contributions', value: String(calendar.totalContributions), sub: 'Last 12 months', bar: theme.aurora[3] },
+    { label: 'Current Streak', value: curText, sub: curRange, bar: theme.aurora[2] },
+    { label: 'Longest Streak', value: longText, sub: longRange, bar: theme.aurora[0] },
   ];
 
   const rx = 916;
@@ -471,7 +495,7 @@ export async function renderStreakCard(calendar, isSample, theme) {
     items.push(
       `<g class="fade" style="animation-delay:${delay}s">
         <rect x="${rx}" y="${ry}" width="${rw}" height="58" rx="9" fill="${theme.tileBg}" stroke="${theme.border}" stroke-width="1.2"/>
-        <rect x="${rx + 14}" y="${ry + 15}" width="8" height="28" rx="2.5" fill="${idx === 2 ? theme.accent : theme.squares[3]}"/>
+        <rect x="${rx + 14}" y="${ry + 15}" width="8" height="28" rx="2.5" fill="${b.bar}"/>
         <text x="${rx + 32}" y="${ry + 24}" font-size="11.5" fill="${theme.muted}">${esc(b.label)}</text>
         <text x="${rx + 32}" y="${ry + 44}" font-size="12" fill="${theme.muted}">${esc(b.sub)}</text>
         <text x="${rx + rw - 16}" y="${ry + 36}" text-anchor="end" font-size="18" font-weight="700" fill="${theme.text}">${esc(b.value)}</text>
@@ -481,7 +505,7 @@ export async function renderStreakCard(calendar, isSample, theme) {
 
   // Caption under graph
   items.push(
-    `<rect class="sq" x="36" y="216" width="11" height="11" rx="2.5" fill="${theme.mode === 'dark' ? '#FF7D80' : '#9A0B10'}" stroke="${theme.text}" stroke-width="0.8" style="animation-delay:0.95s"/>`,
+    `<rect class="sq" x="36" y="216" width="11" height="11" rx="2.5" fill="${streakHighlight}" stroke="${theme.text}" stroke-width="0.8" style="animation-delay:0.95s"/>`,
     `<text class="fade" x="56" y="226" font-size="12" fill="${theme.muted}" style="animation-delay:0.95s">Highlighted squares trace longest contribution streak</text>`
   );
 
@@ -491,9 +515,9 @@ export async function renderStreakCard(calendar, isSample, theme) {
 export async function renderProjectsHeadingCard(theme) {
   const W = 1280;
   const H = 68;
-  const texts = ['projects', 'ls ~/repos --pinned'];
+  const texts = ['projects', 'ls ~/repos --pinned', '4 repos'];
   const body = renderCardTitle(W, theme, 'projects', 'ls ~/repos --pinned', { rightBadge: '4 repos' });
-  return wrapCard(W, H, theme, [...texts, '4 repos'], body);
+  return wrapCard(W, H, theme, texts, body);
 }
 
 export async function renderProjectCard(project, index, theme) {
@@ -505,8 +529,9 @@ export async function renderProjectCard(project, index, theme) {
   const items = [];
 
   const titleDelay = (0.12 + index * 0.1).toFixed(2);
+  const badgeColor = theme.stackAccents[index % theme.stackAccents.length];
   items.push(
-    `<rect class="sq" x="28" y="26" width="12" height="12" rx="2.5" fill="${theme.accent}" style="animation-delay:${titleDelay}s"/>`,
+    `<rect class="sq" x="28" y="26" width="12" height="12" rx="3" fill="${badgeColor}" style="animation-delay:${titleDelay}s"/>`,
     `<text class="fade" x="50" y="37" font-size="16" font-weight="700" fill="${theme.text}" style="animation-delay:${titleDelay}s">${esc(project.name)}</text>`,
     `<text class="fade" x="${W - 28}" y="37" text-anchor="end" font-size="16" fill="${theme.muted}" style="animation-delay:${titleDelay}s">↗</text>`
   );
@@ -516,9 +541,8 @@ export async function renderProjectCard(project, index, theme) {
     items.push(`<text class="fade" x="28" y="${ly}" font-size="13" fill="${theme.muted}" style="animation-delay:${(0.22 + li * 0.08).toFixed(2)}s">${esc(line)}</text>`);
   });
 
-  // Bottom language + tags
   items.push(
-    `<rect class="sq" x="28" y="152" width="10" height="10" rx="2.5" fill="${theme.squares[3]}" style="animation-delay:0.4s"/>`,
+    `<rect class="sq" x="28" y="152" width="10" height="10" rx="2.5" fill="${badgeColor}" style="animation-delay:0.4s"/>`,
     `<text class="fade" x="46" y="161" font-size="12.5" font-weight="700" fill="${theme.text}" style="animation-delay:0.4s">${esc(project.language)}</text>`
   );
 
@@ -537,12 +561,11 @@ export async function renderProjectCard(project, index, theme) {
     tagRight = tx - 8;
   }
 
-  // Animated bottom accent strip of squares
   for (let s = 0; s < 18; s += 1) {
     const sx = 28 + s * 14;
-    const lvl = (s + index) % 4 === 0 ? 3 : (s + index) % 2 === 0 ? 2 : 1;
+    const fill = (s + index) % 4 === 0 ? badgeColor : theme.squares[(s + index) % 2 === 0 ? 2 : 1];
     const delay = (0.25 + s * 0.025).toFixed(3);
-    items.push(`<rect class="sq" x="${sx}" y="182" width="10" height="6" rx="1.5" fill="${theme.squares[lvl]}" style="animation-delay:${delay}s"/>`);
+    items.push(`<rect class="sq" x="${sx}" y="182" width="10" height="6" rx="1.5" fill="${fill}" style="animation-delay:${delay}s"/>`);
   }
 
   return wrapCard(W, H, theme, texts, items.join('\n  '));
@@ -553,7 +576,8 @@ export async function renderLinkCard(link, index, theme) {
   const H = 74;
   const texts = [link.label, '↗'];
   const delay = (0.1 + index * 0.1).toFixed(2);
-  const iconSvg = renderIconSvg(link.icon || link.label, { x: 25, y: 25, size: 24, color: theme.accent });
+  const iconColor = theme.stackAccents[index % theme.stackAccents.length];
+  const iconSvg = renderIconSvg(link.icon || link.label, { x: 25, y: 25, size: 24, color: iconColor });
 
   const items = [
     `<rect class="sq" x="16" y="16" width="42" height="42" rx="9" fill="${theme.tileBg}" stroke="${theme.border}" stroke-width="1" style="animation-delay:${delay}s"/>`,
@@ -581,13 +605,14 @@ export async function renderFooterCard(theme) {
   const gap = 5.3;
   for (let i = 0; i < count; i += 1) {
     const x = (startX + i * (boxW + gap)).toFixed(1);
-    const lvl = i > 40 ? 4 : i > 26 ? 3 : i > 12 ? 2 : 1;
+    const auroraIdx = Math.min(theme.aurora.length - 1, Math.floor((i / count) * theme.aurora.length));
+    const fill = i < 12 ? theme.squares[1] : i < 24 ? theme.squares[2] : theme.aurora[auroraIdx];
     const delay = (0.15 + i * 0.025).toFixed(3);
-    items.push(`<rect class="sq" x="${x}" y="52" width="${boxW}" height="14" rx="3" fill="${theme.squares[lvl]}" style="animation-delay:${delay}s"/>`);
+    items.push(`<rect class="sq" x="${x}" y="52" width="${boxW}" height="14" rx="3" fill="${fill}" style="animation-delay:${delay}s"/>`);
   }
 
   items.push(
-    `<rect class="sq" x="34" y="81" width="10" height="10" rx="2.5" fill="${theme.accent}" style="animation-delay:1.38s"/>`,
+    `<rect class="sq" x="34" y="81" width="10" height="10" rx="2.5" fill="${theme.aurora[0]}" style="animation-delay:1.38s"/>`,
     `<text class="fade" x="52" y="90" font-size="13" fill="${theme.muted}" style="animation-delay:1.38s">${esc(done)}</text>`
   );
 

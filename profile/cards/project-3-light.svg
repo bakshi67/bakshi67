@@ -61,7 +61,7 @@ text { font-family: 'JetBrains Mono', monospace; }
 }
 @keyframes name-sweep {
   0%, 16% { opacity: 0; }
-  22% { opacity: 0.9; }
+  22% { opacity: 0.78; }
   30%, 100% { opacity: 0; }
 }
 @keyframes branch-draw {
@@ -84,42 +84,49 @@ text { font-family: 'JetBrains Mono', monospace; }
   }
 }
 </style>
-  <rect x="1" y="1" width="628" height="203" rx="14" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1.5"/>
-  <rect class="sq" x="28" y="26" width="12" height="12" rx="2.5" fill="#E1141A" style="animation-delay:0.32s"/>
-  <text class="fade" x="50" y="37" font-size="16" font-weight="700" fill="#1E0B0C" style="animation-delay:0.32s">Hybrid-AI-Based-NIDS</text>
-  <text class="fade" x="602" y="37" text-anchor="end" font-size="16" fill="#7A5E5A" style="animation-delay:0.32s">↗</text>
-  <text class="fade" x="28" y="72" font-size="13" fill="#7A5E5A" style="animation-delay:0.22s">Two-stage Random Forest + Isolation Forest engine with</text>
-  <text class="fade" x="28" y="94" font-size="13" fill="#7A5E5A" style="animation-delay:0.30s">SHAP explainability and live Django threat dashboard.</text>
-  <rect class="sq" x="28" y="152" width="10" height="10" rx="2.5" fill="#E1141A" style="animation-delay:0.4s"/>
-  <text class="fade" x="46" y="161" font-size="12.5" font-weight="700" fill="#1E0B0C" style="animation-delay:0.4s">Python</text>
+  <defs>
+    <linearGradient id="card-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="50%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="628" height="203" rx="14" fill="#F6FAF9" stroke="#D5E5E1" stroke-width="1.5"/>
+  <rect class="sq" x="28" y="26" width="12" height="12" rx="3" fill="#7C3AED" style="animation-delay:0.32s"/>
+  <text class="fade" x="50" y="37" font-size="16" font-weight="700" fill="#0F2429" style="animation-delay:0.32s">Hybrid-AI-Based-NIDS</text>
+  <text class="fade" x="602" y="37" text-anchor="end" font-size="16" fill="#52727A" style="animation-delay:0.32s">↗</text>
+  <text class="fade" x="28" y="72" font-size="13" fill="#52727A" style="animation-delay:0.22s">Two-stage Random Forest + Isolation Forest engine with</text>
+  <text class="fade" x="28" y="94" font-size="13" fill="#52727A" style="animation-delay:0.30s">SHAP explainability and live Django threat dashboard.</text>
+  <rect class="sq" x="28" y="152" width="10" height="10" rx="2.5" fill="#7C3AED" style="animation-delay:0.4s"/>
+  <text class="fade" x="46" y="161" font-size="12.5" font-weight="700" fill="#0F2429" style="animation-delay:0.4s">Python</text>
   <g class="fade" style="animation-delay:0.61s">
-        <rect x="521.6" y="145" width="80.4" height="22" rx="6" fill="#F5E8E2" stroke="#EAD3CC" stroke-width="1"/>
-        <text x="561.8000000000001" y="160" text-anchor="middle" font-size="11" fill="#7A5E5A">Security</text>
+        <rect x="521.6" y="145" width="80.4" height="22" rx="6" fill="#ECF4F2" stroke="#D5E5E1" stroke-width="1"/>
+        <text x="561.8000000000001" y="160" text-anchor="middle" font-size="11" fill="#52727A">Security</text>
       </g>
   <g class="fade" style="animation-delay:0.53s">
-        <rect x="464.40000000000003" y="145" width="49.2" height="22" rx="6" fill="#F5E8E2" stroke="#EAD3CC" stroke-width="1"/>
-        <text x="489.00000000000006" y="160" text-anchor="middle" font-size="11" fill="#7A5E5A">SHAP</text>
+        <rect x="464.40000000000003" y="145" width="49.2" height="22" rx="6" fill="#ECF4F2" stroke="#D5E5E1" stroke-width="1"/>
+        <text x="489.00000000000006" y="160" text-anchor="middle" font-size="11" fill="#52727A">SHAP</text>
       </g>
   <g class="fade" style="animation-delay:0.45s">
-        <rect x="391.6" y="145" width="64.8" height="22" rx="6" fill="#F5E8E2" stroke="#EAD3CC" stroke-width="1"/>
-        <text x="424" y="160" text-anchor="middle" font-size="11" fill="#7A5E5A">Django</text>
+        <rect x="391.6" y="145" width="64.8" height="22" rx="6" fill="#ECF4F2" stroke="#D5E5E1" stroke-width="1"/>
+        <text x="424" y="160" text-anchor="middle" font-size="11" fill="#52727A">Django</text>
       </g>
-  <rect class="sq" x="28" y="182" width="10" height="6" rx="1.5" fill="#F08A80" style="animation-delay:0.250s"/>
-  <rect class="sq" x="42" y="182" width="10" height="6" rx="1.5" fill="#F7C6BF" style="animation-delay:0.275s"/>
-  <rect class="sq" x="56" y="182" width="10" height="6" rx="1.5" fill="#E1141A" style="animation-delay:0.300s"/>
-  <rect class="sq" x="70" y="182" width="10" height="6" rx="1.5" fill="#F7C6BF" style="animation-delay:0.325s"/>
-  <rect class="sq" x="84" y="182" width="10" height="6" rx="1.5" fill="#F08A80" style="animation-delay:0.350s"/>
-  <rect class="sq" x="98" y="182" width="10" height="6" rx="1.5" fill="#F7C6BF" style="animation-delay:0.375s"/>
-  <rect class="sq" x="112" y="182" width="10" height="6" rx="1.5" fill="#E1141A" style="animation-delay:0.400s"/>
-  <rect class="sq" x="126" y="182" width="10" height="6" rx="1.5" fill="#F7C6BF" style="animation-delay:0.425s"/>
-  <rect class="sq" x="140" y="182" width="10" height="6" rx="1.5" fill="#F08A80" style="animation-delay:0.450s"/>
-  <rect class="sq" x="154" y="182" width="10" height="6" rx="1.5" fill="#F7C6BF" style="animation-delay:0.475s"/>
-  <rect class="sq" x="168" y="182" width="10" height="6" rx="1.5" fill="#E1141A" style="animation-delay:0.500s"/>
-  <rect class="sq" x="182" y="182" width="10" height="6" rx="1.5" fill="#F7C6BF" style="animation-delay:0.525s"/>
-  <rect class="sq" x="196" y="182" width="10" height="6" rx="1.5" fill="#F08A80" style="animation-delay:0.550s"/>
-  <rect class="sq" x="210" y="182" width="10" height="6" rx="1.5" fill="#F7C6BF" style="animation-delay:0.575s"/>
-  <rect class="sq" x="224" y="182" width="10" height="6" rx="1.5" fill="#E1141A" style="animation-delay:0.600s"/>
-  <rect class="sq" x="238" y="182" width="10" height="6" rx="1.5" fill="#F7C6BF" style="animation-delay:0.625s"/>
-  <rect class="sq" x="252" y="182" width="10" height="6" rx="1.5" fill="#F08A80" style="animation-delay:0.650s"/>
-  <rect class="sq" x="266" y="182" width="10" height="6" rx="1.5" fill="#F7C6BF" style="animation-delay:0.675s"/>
+  <rect class="sq" x="28" y="182" width="10" height="6" rx="1.5" fill="#5EEAD4" style="animation-delay:0.250s"/>
+  <rect class="sq" x="42" y="182" width="10" height="6" rx="1.5" fill="#A7F3D0" style="animation-delay:0.275s"/>
+  <rect class="sq" x="56" y="182" width="10" height="6" rx="1.5" fill="#7C3AED" style="animation-delay:0.300s"/>
+  <rect class="sq" x="70" y="182" width="10" height="6" rx="1.5" fill="#A7F3D0" style="animation-delay:0.325s"/>
+  <rect class="sq" x="84" y="182" width="10" height="6" rx="1.5" fill="#5EEAD4" style="animation-delay:0.350s"/>
+  <rect class="sq" x="98" y="182" width="10" height="6" rx="1.5" fill="#A7F3D0" style="animation-delay:0.375s"/>
+  <rect class="sq" x="112" y="182" width="10" height="6" rx="1.5" fill="#7C3AED" style="animation-delay:0.400s"/>
+  <rect class="sq" x="126" y="182" width="10" height="6" rx="1.5" fill="#A7F3D0" style="animation-delay:0.425s"/>
+  <rect class="sq" x="140" y="182" width="10" height="6" rx="1.5" fill="#5EEAD4" style="animation-delay:0.450s"/>
+  <rect class="sq" x="154" y="182" width="10" height="6" rx="1.5" fill="#A7F3D0" style="animation-delay:0.475s"/>
+  <rect class="sq" x="168" y="182" width="10" height="6" rx="1.5" fill="#7C3AED" style="animation-delay:0.500s"/>
+  <rect class="sq" x="182" y="182" width="10" height="6" rx="1.5" fill="#A7F3D0" style="animation-delay:0.525s"/>
+  <rect class="sq" x="196" y="182" width="10" height="6" rx="1.5" fill="#5EEAD4" style="animation-delay:0.550s"/>
+  <rect class="sq" x="210" y="182" width="10" height="6" rx="1.5" fill="#A7F3D0" style="animation-delay:0.575s"/>
+  <rect class="sq" x="224" y="182" width="10" height="6" rx="1.5" fill="#7C3AED" style="animation-delay:0.600s"/>
+  <rect class="sq" x="238" y="182" width="10" height="6" rx="1.5" fill="#A7F3D0" style="animation-delay:0.625s"/>
+  <rect class="sq" x="252" y="182" width="10" height="6" rx="1.5" fill="#5EEAD4" style="animation-delay:0.650s"/>
+  <rect class="sq" x="266" y="182" width="10" height="6" rx="1.5" fill="#A7F3D0" style="animation-delay:0.675s"/>
 </svg>
