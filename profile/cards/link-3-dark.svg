@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="296" height="74" viewBox="0 0 296 74" role="img">
+  <style>
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(data:font/woff2;base64,d09GMgABAAAAAAP8ABAAAAAACCgAAAOiAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiQbHhxaBmA/U1RBVF4AZBEICoQgg0ILGgABNgIkAzAEIAWEPgcgDAcblgZRFFEl++Igk+tnMcSsFVPo0nR7OkTTN4hRg61x68cRW7+z4Pk+r/7cl3TXdDKgdmL3EJkPailiTe0hrMgcze0e80QdkEyaJEYSsYlYqeRMhIfP2/vbiEewCzCIBjTsLvBEIolS7u73P4A67NQSrB84proob620Aa2NhxVtXSIziKb1K01HM3wMupscqKtHI8AbAAjhIgQcCeIxRJv7oK12cYAEHWDbARPEXLjQ7UuLsFXIAdmteUkKtp1gQ6Ws8ZQMicMNegb0wjspQu+glx6ykhN1qx4ATZtl0g83oODii4sfqHEAcIF4av37/wftl+x46Hl6F1RXD0C8KCG8KBAsDJKFruG8jYCRJyEjP0SqohiNUOEPAAI0oEKXlaBeQDV3ygTkA6CAdrBO8Oci2gH+CsIg3tQCQyBRUwdGX9edcMwOW22zJeG/V0ja+QHwBhAOMMBacMa4gi2so6i0kwhHcGTE2xnmG2kYPqHeppgOQ3wwdJMCYerfM3DxHZFZd80lt8k0u4mpG2JkzbzVbcldkVl3jMW3YObtGTIqpZHb4N1uM5dcjTNv3eqNzT7mNoBm81G71iuzu9mjp9HNqPkx03fPKkObdWNhWI1efM6pz3eXnWXmmZHWuvx11vzka5n8wMJGC9NlDRnbb1f/wWM7qzsayoODZerOXg+MDAyu6KhPaSmsqClfX05oC4s8Ve717mqyXJ4BObn9KmqE3L4Dcjzpvu6B3fLEr1ldlvuV5lU9pT2tMsXjrikv89R4Yhx0tS532NJvnbTo/8CGUTteDD/hOB03csdXaY/UXiODkj0ttTWdA4f2mNRrRMn7/EJ3lbsfWQsTOmJirYQEKzamA5WKE3Bi+vGtDoCuoLI0l3mNACpfLy9PXNLfr/QbNaFp7wAPb+zfDO7+4NrnXwM7S/XQXgAnBUDwu83qmED8x8aA+GrvroVbBBSAFq8j8A183BqA1wjwtoqXI5wE/v00CpgW00hzAWf8rMgi2p+s+LpC1pT6knXZWLJDpAXJKVOFTcBbKFnH1xWyH96M/5Q/KWDRKAiqKRtBJqCcMQQcnm2GYcOZCAKVZUmj0rTsMDgOGcF0wjBZBBpVSV9bX09vu6nEuZVUGybKyAxudHlvY/gLOyc0uoD5xVxJXzfylBw6QGaEJy/bMGlEDGrrsjGHjacxF+mqR3pseqN+qKODI0xem4PURtEoOi6Qdof7bqwmzJfMHqoPEPknwp43fRkA) format('woff2');}@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAAPoABAAAAAAB/gAAAOOAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiQbHhxaBmA/U1RBVEwAZBEICoQcgzsLGgABNgIkAzAEIAWEJgcgDAcbZQZRFDEm+5lg0+lbYBFaDqM0AQ9jWctqxLim0Z8MLwR5CeJ7nbbvy/HYkoMMh0DOAXFN2ANSSd1NdLWme0HwdBNFIBMFXAT1hLcPm4Iw1ao8fN7e33YjHEEXYDAKaNhd4IkEYAF19/sfIB/2xOX4f4uuaZ2HGUdz2po21rKAIo8mSE9/7/kDpVHgCQYADWMXtESVCHAAACHshCRxYDrQhWhge931M+RYAKYJ0EDlWEt8ni+ZBFSAHN2vuAJME8GAYVlTVA9yk4ctAWAjrBQRurCUvuqaKepRfQGab8vJPCoABTvTUvzFpg2AwyKI+r/rCbRfhhHY+/451FCvQIQ0IWwU8JEAMRL3GIsYMO6SPeaO8JGiESo8AECAAkhX10BNQH0AFNCAjyQBPlI6AB5qkiDCyTWdzSVSAdXea/5yyQWH7HfAvoSpV0iauANwAAgA6GA7OK/GfXScoKg0EcdABEjIYfV3C9J1Vz+HIYamiyu6MjBcDIsrvZzPRJY9NzqfkmT0FsOii5689Envzsciyx7pzgew9OEw57MODlp8Co78gtF5O9h48mSAGu4zrovFlJGt9O2n99ZFBqNg9IzStY4FNcF5Q/fdLJ67ztJr/Sdv69omjnvPZsyrRaPzZvLf3n3ktKE7ho2Y1qOmvaX6Wqi2fO+iV/PHhVyrbm/xn5DRkO3MbsjI6JPjzOlDir1uTG7B0EpnJbEZqbra0SnjjugRXzQ/P6lkwgLXuvk9vWvCCgfm5S0q9P0ktEy/VX1qWvi5s9PpeLVofZ9Vz9efsJ8O3rTqc58vtMbNHxcVUtPWXNtt6IQB4xYNzMpNT6vP6UvysrgLkZEX4vDLqDisgBXDS77rAtACKk3z0rQIoPIs3ksnzRriXvIvp2k/AF4/OrkXPP7qwe+X2My2GqD9IqwUAMErjqnZgHfVj8CYdUfpy6cDmMje/Bq4B27qALz69cItbM6xrpnqNAoYnDTS7MA1HxJGhPhnFJtrjCbPH2MRR2JcBNnTVjE6CgEHP8aKzTXGHQf9N/KgALpDPplwQmQem+qNzmaykDMdWYvIbELsBhLQyBryaF7pIjEbEri5sbmZ2cAo5xj3dj25pbO15YJuvPv0yxso8Cs6SpWbmzpJ7rkA6HtsUMu9CHLoVIRbuSAWFOFv1WUhJBBbmJgw2YjlQjGmQr6JdujkiOWeJNM6c5Q5QHReCnPVUhsAAA==) format('woff2');}
+text { font-family: 'JetBrains Mono', monospace; }
+.sq {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: sq-pop 12s ease-out infinite both;
+}
+.drop {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: sq-drop 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
+}
+.flip {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: tile-flip 12s ease-out infinite both;
+}
+.fade {
+  animation: row-fade 12s ease-out infinite both;
+}
+.sweep {
+  opacity: 0;
+  animation: name-sweep 12s ease-in-out infinite both;
+}
+.branch {
+  animation: branch-draw 12s ease-out infinite both;
+}
+@keyframes sq-pop {
+  0% { opacity: 1; transform: scale(1); }
+  4% { opacity: 0; transform: scale(0.25); }
+  8% { opacity: 0; transform: scale(0.25); }
+  13% { opacity: 1; transform: scale(1.08); }
+  16% { opacity: 1; transform: scale(1); }
+  100% { opacity: 1; transform: scale(1); }
+}
+@keyframes sq-drop {
+  0% { opacity: 1; transform: translateY(0) scale(1); }
+  4% { opacity: 0; transform: translateY(6px) scale(0.4); }
+  8% { opacity: 0; transform: translateY(-18px) scale(0.7); }
+  14% { opacity: 1; transform: translateY(1px) scale(1.04); }
+  17% { opacity: 1; transform: translateY(0) scale(1); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+@keyframes tile-flip {
+  0% { opacity: 1; transform: scale(1); }
+  4% { opacity: 0; transform: scaleX(0.15) scaleY(0.85); }
+  8% { opacity: 0; transform: scaleX(0.15) scaleY(0.85); }
+  15% { opacity: 1; transform: scaleX(1.04) scaleY(1); }
+  18% { opacity: 1; transform: scale(1); }
+  100% { opacity: 1; transform: scale(1); }
+}
+@keyframes row-fade {
+  0% { opacity: 1; transform: translateX(0); }
+  4% { opacity: 0; transform: translateX(4px); }
+  8% { opacity: 0; transform: translateX(-6px); }
+  15% { opacity: 1; transform: translateX(0); }
+  100% { opacity: 1; transform: translateX(0); }
+}
+@keyframes name-sweep {
+  0%, 16% { opacity: 0; }
+  22% { opacity: 0.9; }
+  30%, 100% { opacity: 0; }
+}
+@keyframes branch-draw {
+  0% { stroke-dashoffset: 0; opacity: 1; }
+  4% { stroke-dashoffset: 240; opacity: 0.2; }
+  8% { stroke-dashoffset: 240; opacity: 0.2; }
+  20% { stroke-dashoffset: 0; opacity: 1; }
+  100% { stroke-dashoffset: 0; opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sq, .drop, .flip, .fade, .branch {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+    stroke-dashoffset: 0 !important;
+  }
+  .sweep {
+    animation: none !important;
+    opacity: 0 !important;
+  }
+}
+</style>
+  <rect x="1" y="1" width="294" height="72" rx="14" fill="#140A0B" stroke="#2E1A1C" stroke-width="1.5"/>
+  <rect class="sq" x="16" y="16" width="42" height="42" rx="9" fill="#1C0E10" stroke="#2E1A1C" stroke-width="1" style="animation-delay:0.30s"/>
+  <g class="fade" style="animation-delay:0.30s"><g transform="translate(25,25) scale(1.0000)"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" fill="#FF5A5E"/></g></g>
+  <text class="fade" x="72" y="42" font-size="15" font-weight="700" fill="#FBF3EC" style="animation-delay:0.30s">LinkedIn</text>
+  <text class="fade" x="276" y="42" text-anchor="end" font-size="15" fill="#A98F8B" style="animation-delay:0.30s">↗</text>
+</svg>

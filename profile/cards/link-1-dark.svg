@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="296" height="74" viewBox="0 0 296 74" role="img">
+  <style>
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(data:font/woff2;base64,d09GMgABAAAAAAQIABAAAAAACCwAAAOvAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhxaBmA/U1RBVF4AbBEICoQcg0gLGgABNgIkAzAEIAWEPgcgDAcbogbILgdsYzJWw1gKHzbNiEJMrNgrNl7kR1N3csH//+/3+7n2uc/OQdQiUTRBU4sMSnkZvBESIYl9C0lMsvnVmm6B+AMI92Eu03U+l4KRiEJVODYOaHwJgGN5H7kCzKZpJFcENTXImgdWNOHmgVb/l/kXboB/ddieMqUUZkYtj++cWOp8f9w7/c8SXBu8izL+NDc2NkgX9altAWUwxqIuzyPp0i+ULYXaJe8CsPjqoRDIAADGERHHkZgUEfAqDCprbA6noVYE+A9AwOtEK595PrUwQzahGaijLURBPf4TwI5RWlieW4daIAUiAJKpOLt8fRScDuwSg51YD2Akn64h6kAfMKSIaPlAw/UAXEMWEvrzF+4nUFYDZbcvHsAK7DHUqCKSZKBABWhQvj29TMqA1Y2Z9bJspEm3ao5YIAcABBywQKRdsGfA2rqGkHphRHZkUbl5Kk0D8rSqYGrELVqxDmOQf/QNnbWE6J0iAdFN/2QAyABQAvBgH7jShgJAtJVkTNQkbX+lpQp8dl5WUX5jiIWNe/fYv3vXJ83J2Qc6uG9Yg/MKxgchBX9yCiseDBrRMk21Z57cv69YlL48K6wAXyg+oBA6PxkQ+vCTu0jfC5FA6DiYSsGPJYJp6/sTQYFcnA4prJ08gruqzb0sfWng/XtoXKufopF+Or+be1+6s29p9tvsXp9l39Pdtd1NoUTQf5+8H0mtXPpr+7o20fZ2eN9WefehDXaqfDyBR/Fv79XhYGephzaQxAaGVdpJdEBrJwyB9r0m0CHSTpahmAUh54EziVvMtILJ7xRwQX6la9BZCI+Gc4vrE6zRPmR3m01Oj3MSlluiIY/rMnl52Xf5OfraUGM9aQPJUXbr0HCSxUoODyWgvIBKEBcyMLMAwASwUpfCNQJWHc2F2h8NZ3R9jYfcR+DJHVzk5//NT6M0OB16DXEGQPjrmvXMWJ7ZQRnBZ/T5UcA4WMMz8nAOGAyvBMA7BECGPZIOibMucwwE6zgKp4BL/KhdUuHTZbJcdzldDlyRDouumDJhZ1wbdoggQ5EcMYjalU0G/0/lUA9GYRtmbAogZqxbMSdnwYoly4igBQSNMWPFpqIIbBMmk7RgScm6GYysBYyiFdgmipqcmopqv0qZkSh2R1exCKJZLq9tNX9hpQu2ZQ/zReKpojKOUdI9WGjhyaPiGNiqBXN7RyElxDKMWSUKmeYjthSZKSgsWUEsK5klNwfboLigXcV3CyIVBLr/UQOk9FT/W/gc) format('woff2');}@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAAQEABAAAAAACAAAAAOpAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhxaBmA/U1RBVEwAbBEICoQcgz8LGgABNgIkAzAEIAWEJgcgDAcbbwbIPgxwQzYPoDWEpvWUPGJCKGZRWm63sh08v/Ljnrng/2s/9Ny3n/cHAFUcKVTMKhJ4PFkquMqqCgVoRHVZdirJBf5nf+8d5LefZA36Vht4+pwcEpmUVuLGA3A/e8sEicLZxmvd7poOO3T6Rc6PTg81WitpouxseQ8WYEBZEGAAUu3abjqEbBB1a6nXuiR1IWtiVAIjVDhu5svnPyxAfyTF5sv/wjIrLtVf+n+xlsOAB2P8llq0FSrdntItQCGvDUunCAUzAcnENOKYYeyCF3g1AjkAMI6IOI6EUnwPZOoNqxhP9XaoFwAeADrkHlKVn0cOZ3MJaAVaXdYh0IgHhAmTdHgyH4N6IIwAIIlEbPPtQXgt/JEQFvg1wGQ0X1uooWFgSNn68jeZGALwnGa5yO29wv2oqxkq7n4Da9tn0KyGSMJAuUrQrvJmJ5SrALYvZ2MVRUi5ao5YqBgABAyguH0E2wT2BsCAA+WqCJSrtgYo1a6KaWYWEBaTlJH7h6rq/0mO1pQvKRIY3fVPEYAcQDUgA8+AV0WUg5zRP8OYnUhAubQ8KyotrCxr9qG/updz1Swzl8WPu9hM8C6TV5t4sqCCCIa9GvwFhqWC4D1VBufde7akoafLFjFSx4pppOMvJ5wvCT2+v2iLQNYUstzl9JCXX7j0XDy7wZNlH+QZOudt+n97yOItyGV8f5SlKfRvXet/t7+e4adUumw+7TAdJW7/Z1W/Z3ML/fnL6KX54v4Ei8GMI5gZ1w/Hgh5FjZ6fAZcc2aazZ6SbUpsJ0JUqf46XbDH+kTFqgL7Z9VMpecYmLp1qF8JjJo/zWKPHH59Fr1QYYTJFw3BDaOZ2Gdq3z+LwdP/mKaLtnAG3aF/Vxq/awcusTTWI+HK2sBvAFLCOKzWuqQDWC/YfH74l6v+fOPcL8GW/aLD79+nP8QHbjPwmEQMg/Gi/bXZw9yVdVLDTeXiNV8IApq4eQ1BiCrhvAuAzArmnJF4SLbWfY8C7xFE0BT7yMyOp90Em8ZGcPusU6DRDoVpKTaQdSkuQq6SIxEcqIpf9RsU0ggVJcbMSNHJmxYTNc/ELCwrJ0fLLkcqYFZaQZZCUkEQglRSzwMkvIyssKQFBRURFQZnoQziL2Ib2HI+WFG9DC259+WqZpJSyzFWMB3ORvQDCXoG/jQNOMstIivCbnzpJIi8nJCkzyIVeMpCTwmO4SEiCwjrflzeHaF5SHMnolHTFFEYVW9lDqACpfOsePrgBAAA=) format('woff2');}
+text { font-family: 'JetBrains Mono', monospace; }
+.sq {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: sq-pop 12s ease-out infinite both;
+}
+.drop {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: sq-drop 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
+}
+.flip {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: tile-flip 12s ease-out infinite both;
+}
+.fade {
+  animation: row-fade 12s ease-out infinite both;
+}
+.sweep {
+  opacity: 0;
+  animation: name-sweep 12s ease-in-out infinite both;
+}
+.branch {
+  animation: branch-draw 12s ease-out infinite both;
+}
+@keyframes sq-pop {
+  0% { opacity: 1; transform: scale(1); }
+  4% { opacity: 0; transform: scale(0.25); }
+  8% { opacity: 0; transform: scale(0.25); }
+  13% { opacity: 1; transform: scale(1.08); }
+  16% { opacity: 1; transform: scale(1); }
+  100% { opacity: 1; transform: scale(1); }
+}
+@keyframes sq-drop {
+  0% { opacity: 1; transform: translateY(0) scale(1); }
+  4% { opacity: 0; transform: translateY(6px) scale(0.4); }
+  8% { opacity: 0; transform: translateY(-18px) scale(0.7); }
+  14% { opacity: 1; transform: translateY(1px) scale(1.04); }
+  17% { opacity: 1; transform: translateY(0) scale(1); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+@keyframes tile-flip {
+  0% { opacity: 1; transform: scale(1); }
+  4% { opacity: 0; transform: scaleX(0.15) scaleY(0.85); }
+  8% { opacity: 0; transform: scaleX(0.15) scaleY(0.85); }
+  15% { opacity: 1; transform: scaleX(1.04) scaleY(1); }
+  18% { opacity: 1; transform: scale(1); }
+  100% { opacity: 1; transform: scale(1); }
+}
+@keyframes row-fade {
+  0% { opacity: 1; transform: translateX(0); }
+  4% { opacity: 0; transform: translateX(4px); }
+  8% { opacity: 0; transform: translateX(-6px); }
+  15% { opacity: 1; transform: translateX(0); }
+  100% { opacity: 1; transform: translateX(0); }
+}
+@keyframes name-sweep {
+  0%, 16% { opacity: 0; }
+  22% { opacity: 0.9; }
+  30%, 100% { opacity: 0; }
+}
+@keyframes branch-draw {
+  0% { stroke-dashoffset: 0; opacity: 1; }
+  4% { stroke-dashoffset: 240; opacity: 0.2; }
+  8% { stroke-dashoffset: 240; opacity: 0.2; }
+  20% { stroke-dashoffset: 0; opacity: 1; }
+  100% { stroke-dashoffset: 0; opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sq, .drop, .flip, .fade, .branch {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+    stroke-dashoffset: 0 !important;
+  }
+  .sweep {
+    animation: none !important;
+    opacity: 0 !important;
+  }
+}
+</style>
+  <rect x="1" y="1" width="294" height="72" rx="14" fill="#140A0B" stroke="#2E1A1C" stroke-width="1.5"/>
+  <rect class="sq" x="16" y="16" width="42" height="42" rx="9" fill="#1C0E10" stroke="#2E1A1C" stroke-width="1" style="animation-delay:0.10s"/>
+  <g class="fade" style="animation-delay:0.10s"><g transform="translate(25,25) scale(1.0000)"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20z" fill="none" stroke="#FF5A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M2 12h20" fill="none" stroke="#FF5A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" fill="none" stroke="#FF5A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+  <text class="fade" x="72" y="42" font-size="15" font-weight="700" fill="#FBF3EC" style="animation-delay:0.10s">Portfolio</text>
+  <text class="fade" x="276" y="42" text-anchor="end" font-size="15" fill="#A98F8B" style="animation-delay:0.10s">↗</text>
+</svg>

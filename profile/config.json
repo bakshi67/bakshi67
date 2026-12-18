@@ -1,0 +1,106 @@
+{
+  "username": "bakshi67",
+  "name": "ARGHA",
+  "fullName": "Argha Bakshi",
+  "role": "AI & Full-Stack Developer — Deep Learning, XAI & Systems",
+  "location": "Kolkata, India",
+  "avatar": "profile/avatar.jpg",
+  "avatarCrop": {
+    "left": 0.24,
+    "top": 0.01,
+    "width": 0.67,
+    "height": 0.49
+  },
+  "about": [
+    {
+      "message": "building explainable semantic comms for remote patient monitoring",
+      "date": "Nov 2026"
+    },
+    {
+      "message": "shipping VideoMind AI, an autonomous YouTube RAG & PDF report agent",
+      "date": "Oct 2026"
+    },
+    {
+      "message": "engineered hybrid NIDS (SHAP) & YOLOv8 road hazard ADAS pipelines",
+      "date": "Aug 2026"
+    },
+    {
+      "message": "interned on IoT embedded sensor firmware at Jadavpur University",
+      "date": "Jun 2025"
+    },
+    {
+      "message": "init: B.Tech CSE at IEM Kolkata, started building in Python & AI",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    "Python",
+    "TypeScript",
+    "JavaScript",
+    "PyTorch",
+    "Scikit-learn",
+    "OpenCV",
+    "Django",
+    "FastAPI",
+    "React",
+    "Streamlit",
+    "Docker",
+    "MySQL",
+    "HTML5",
+    "CSS3",
+    "Git",
+    "Google Gemini"
+  ],
+  "projects": [
+    {
+      "name": "final-year-project-",
+      "url": "https://github.com/bakshi67/final-year-project-",
+      "description": "Multimodal ECG/PPG/SpO2 deep learning with XAI and MQTT semantic communication for remote patient monitoring.",
+      "language": "Python",
+      "tags": ["PyTorch", "XAI", "MQTT"]
+    },
+    {
+      "name": "videomind-ai",
+      "url": "https://github.com/bakshi67/videomind-ai",
+      "description": "Autonomous multi-agent pipeline turning YouTube videos into PDF/DOCX reports and timestamp-grounded RAG chat.",
+      "language": "Python",
+      "tags": ["Multi-Agent", "RAG", "TypeScript"]
+    },
+    {
+      "name": "Hybrid-AI-Based-NIDS",
+      "url": "https://github.com/bakshi67/Hybrid-AI-Based-Network-Intrusion-Detection-System-NIDS-",
+      "description": "Two-stage Random Forest + Isolation Forest engine with SHAP explainability and live Django threat dashboard.",
+      "language": "Python",
+      "tags": ["Django", "SHAP", "Security"]
+    },
+    {
+      "name": "road-hazard-detection",
+      "url": "https://github.com/bakshi67/road-hazard-detection",
+      "description": "YOLOv8 road hazard detection with severity scoring, road risk index, and Grad-CAM explainability for ADAS.",
+      "language": "Jupyter Notebook",
+      "tags": ["YOLOv8", "OpenCV", "ADAS"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Portfolio",
+      "icon": "portfolio",
+      "url": "https://github.com/bakshi67/Argha-Bakshi-Portfolio"
+    },
+    {
+      "label": "GitHub",
+      "icon": "github",
+      "url": "https://github.com/bakshi67"
+    },
+    {
+      "label": "LinkedIn",
+      "icon": "linkedin",
+      "url": "https://linkedin.com/in/argha-bakshi-137175352"
+    },
+    {
+      "label": "Email",
+      "icon": "gmail",
+      "url": "mailto:bakshiargha67@gmail.com"
+    }
+  ]
+}
