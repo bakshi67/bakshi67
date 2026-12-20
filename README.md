@@ -86,7 +86,7 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/bakshi67/Argha-Bakshi-Portfolio">
+<a href="https://bakshi67.github.io/Argha-Bakshi-Portfolio/">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-1-light.svg">

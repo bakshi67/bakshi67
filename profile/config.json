@@ -2,7 +2,7 @@
   "username": "bakshi67",
   "name": "ARGHA",
   "fullName": "Argha Bakshi",
-  "role": "AI & Full-Stack Developer — Deep Learning, XAI & Systems",
+  "role": "AI & Full-Stack Developer — Research Intern @ India Internet Foundation",
   "location": "Kolkata, India",
   "avatar": "profile/avatar.jpg",
   "avatarCrop": {
@@ -12,6 +12,10 @@
     "height": 0.49
   },
   "about": [
+    {
+      "message": "Research Intern @ IIF: WHOIS & RSSAC002 ETL pipelines (Airflow, Postgres)",
+      "date": "Aug 2026 – Present"
+    },
     {
       "message": "building explainable semantic comms for remote patient monitoring",
       "date": "Nov 2026"
@@ -85,7 +89,7 @@
     {
       "label": "Portfolio",
       "icon": "portfolio",
-      "url": "https://github.com/bakshi67/Argha-Bakshi-Portfolio"
+      "url": "https://bakshi67.github.io/Argha-Bakshi-Portfolio/"
     },
     {
       "label": "GitHub",
