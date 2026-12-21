@@ -464,6 +464,7 @@ text { font-family: 'JetBrains Mono', monospace; }
   <rect class="sq" x="852" y="166" width="13.5" height="13.5" rx="2.8" fill="#38BDF8" style="animation-delay:0.998s"/>
   <rect class="sq" x="852" y="182" width="13.5" height="13.5" rx="2.8" fill="#161B22" style="animation-delay:0.998s"/>
   <rect class="sq" x="868" y="86" width="13.5" height="13.5" rx="2.8" fill="#2563A6" style="animation-delay:1.016s"/>
+  <rect class="sq" x="868" y="102" width="13.5" height="13.5" rx="2.8" fill="#161B22" style="animation-delay:1.016s"/>
   <g class="fade" style="animation-delay:0.30s">
         <rect x="916" y="76" width="328" height="58" rx="9" fill="#1C2333" stroke="#30394B" stroke-width="1.2"/>
         <rect x="930" y="91" width="8" height="28" rx="2.5" fill="#38BDF8"/>
